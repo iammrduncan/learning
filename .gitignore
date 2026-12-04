@@ -1,0 +1,21 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local HuggingFace / PyTorch caches if stored inside repo
+.cache/
+*.safetensors
+*.bin
+*.pt
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

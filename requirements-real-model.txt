@@ -1,0 +1,11 @@
+# Dependencies for Track 2 (real-model/) and Track 3 (probes/) scripts.
+# Track 1 scripts (including all 8 looped-models scripts and CPU training pipelines)
+# require Python 3.10+ standard library only and need ZERO pip packages.
+#
+# Most real-model scripts load LiquidAI/LFM2.5-230M (~460 MB download in bfloat16,
+# pinned to revision 40cb2ad3b3044d5a41eee083a6103c8b523afa45).
+# Header-only scripts (size.py, labels.py) require only huggingface_hub.
+
+torch>=2.6.0
+transformers>=5.0.0
+huggingface_hub>=0.28.0
