@@ -5,6 +5,8 @@
 > **Quick study notes:** [notes.md](notes.md)  
 > **Runnable code & quickstart:** [README.md](README.md)  
 > **Printable PDF:** [looped-models.pdf](looped-models.pdf)  
+> **Watch full lesson:** https://www.youtube.com/watch?v=zmgOHKlOelI  
+> **Watch In Code companion:** https://www.youtube.com/watch?v=IioUTjl29Sw  
 > **Discord community:** https://discord.gg/3Qs2uejUf9
 
 How can an AI model think twice as deep without storing twice as many weights, what breaks when you loop the same layers over and over, and how do teams actually build, serve, and retrofit existing models into loops?

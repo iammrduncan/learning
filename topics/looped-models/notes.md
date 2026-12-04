@@ -2,10 +2,12 @@
 
 - **Canonical URL:** https://hackersintheloop.org/learn/topics/looped-models/
 - **Collections:** architectures, model-internals, inference-and-systems
-- **YouTube Playlist:** https://www.youtube.com/playlist?list=PLXpB7sA-3FIE
+- **YouTube Playlist:** https://www.youtube.com/playlist?list=PLaJM4ftb9CXs
 - **Full Reading Guide:** [reading.md](reading.md)
 - **Printable PDF:** [looped-models.pdf](looped-models.pdf)
 - **Runnable Code:** [README.md](README.md)
+- **Full Lesson Video:** https://www.youtube.com/watch?v=zmgOHKlOelI
+- **In Code Video:** https://www.youtube.com/watch?v=IioUTjl29Sw
 - **Discord Community:** https://discord.gg/3Qs2uejUf9
 
 ## Core Question
