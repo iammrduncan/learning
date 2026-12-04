@@ -6,7 +6,8 @@
 > **Runnable code & quickstart:** [README.md](README.md)  
 > **Printable PDF:** [why-ai-replies-go-weird.pdf](why-ai-replies-go-weird.pdf)  
 > **Watch full lesson:** https://www.youtube.com/watch?v=bxzdxS4Gmgg  
-> **Watch In Code companion:** https://www.youtube.com/watch?v=DsHAr5fJFyE
+> **Watch In Code companion:** https://www.youtube.com/watch?v=DsHAr5fJFyE  
+> **Discord community:** https://discord.gg/3Qs2uejUf9
 
 Ask an AI model a plain geography question and get blank line breaks. Drop one hidden symbol nobody typed and watch a 95 percent `Paris` vanish from the top five choices. Ask for the single best short slogan and watch an eight-piece answer double to seventeen pieces.
 

@@ -2,6 +2,8 @@
 
 Reading guides, study notes, printable PDFs, and runnable code for every standalone topic, **`In code` video**, CPU training experiment, and real-model measurement in the **Custom Silicon Book** series on [Hackers in the Loop](https://hackersintheloop.org/learn/).
 
+Questions, bug reports, or want to share what you built? Join the **[Hackers in the Loop Discord](https://discord.gg/3Qs2uejUf9)**.
+
 ## What Is Inside Every Topic Folder
 
 Every folder under `topics/<slug>/` gives you both the reading edition and the runnable code in one place:
@@ -113,3 +115,10 @@ Inside `topics/looped-models/`, all 8 scripts live directly at the topic root be
 - **Pinned real model (Topics 1 through 7):** `LiquidAI/LFM2.5-230M` at commit `40cb2ad3b3044d5a41eee083a6103c8b523afa45` (`torch.bfloat16` by default). Original empirical measurements were recorded on Apple M4 Pro CPU (`Python 3.12`, PyTorch, Transformers `5.x`). Minor floating-point differences in the last decimal place or wall-clock timings are normal across different CPUs/GPUs.
 - **Deterministic pure-Python runs (all 8 topics):** All 44 Track 1 scripts use fixed random seeds and Python 3 stdlib only, reproducing exact numbers byte-for-byte on any OS.
 - **One explicitly unverified probe:** [`topics/size-vs-accuracy/probes/naive_one_byte_lfm.py`](topics/size-vs-accuracy/probes/naive_one_byte_lfm.py) is marked `pending_local_model_run` (syntax-checked only; its output is not cited in any video or chapter). Every other script in this repository corresponds to verified runs recorded in the topic research ledgers.
+
+---
+
+## Community
+
+- **Website & Videos:** [hackersintheloop.org/learn/](https://hackersintheloop.org/learn/)
+- **Discord:** [Join Hackers in the Loop](https://discord.gg/3Qs2uejUf9) to ask questions, compare local runs, and discuss upcoming topics.

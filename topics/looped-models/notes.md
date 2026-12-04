@@ -6,6 +6,7 @@
 - **Full Reading Guide:** [reading.md](reading.md)
 - **Printable PDF:** [looped-models.pdf](looped-models.pdf)
 - **Runnable Code:** [README.md](README.md)
+- **Discord Community:** https://discord.gg/3Qs2uejUf9
 
 ## Core Question
 

@@ -11,6 +11,7 @@ Code for the **bfloat16 vs. float16** topic (`T-bfloat16-vs-float16`), explainin
 - **Web Edition:** https://hackersintheloop.org/learn/topics/bfloat16-vs-float16/
 - **Watch Full Lesson:** https://www.youtube.com/watch?v=oVCFoFab_FM
 - **Watch In Code Companion:** https://www.youtube.com/watch?v=i3Dg3yAOHzk
+- **Discord Community:** [Join Hackers in the Loop](https://discord.gg/3Qs2uejUf9)
 <!-- END-STUDY-LINKS -->
 
 ## Track 1: Zero-Dependency Python 3 (`< 0.1 s` each)

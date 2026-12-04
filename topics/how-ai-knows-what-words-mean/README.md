@@ -11,6 +11,7 @@ Code for the **How AI Knows What Words Mean** topic (`T-how-ai-knows-what-words-
 - **Web Edition:** https://hackersintheloop.org/learn/topics/how-ai-knows-what-words-mean/
 - **Watch Full Lesson:** https://www.youtube.com/watch?v=6vwvsVmgwtc
 - **Watch In Code Companion:** https://www.youtube.com/watch?v=3ss_6cK7FIo
+- **Discord Community:** [Join Hackers in the Loop](https://discord.gg/3Qs2uejUf9)
 <!-- END-STUDY-LINKS -->
 
 ## Track 1: Zero-Dependency Python 3 (`< 0.1 s` each)

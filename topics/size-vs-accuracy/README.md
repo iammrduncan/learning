@@ -11,6 +11,7 @@ Code for the **Size vs. Accuracy** topic (`T-size-vs-accuracy`), covering bit bu
 - **Web Edition:** https://hackersintheloop.org/learn/topics/size-vs-accuracy/
 - **Watch Full Lesson:** https://www.youtube.com/watch?v=pC35mk8Wuqo
 - **Watch In Code Companion:** https://www.youtube.com/watch?v=lAnC7XlGjYE
+- **Discord Community:** [Join Hackers in the Loop](https://discord.gg/3Qs2uejUf9)
 <!-- END-STUDY-LINKS -->
 
 ## Track 1: Zero-Dependency Python 3 (`< 0.1 s` each)

@@ -6,7 +6,8 @@
 > **Runnable code & quickstart:** [README.md](README.md)  
 > **Printable PDF:** [bfloat16-vs-float16.pdf](bfloat16-vs-float16.pdf)  
 > **Watch full lesson:** https://www.youtube.com/watch?v=oVCFoFab_FM  
-> **Watch In Code companion:** https://www.youtube.com/watch?v=i3Dg3yAOHzk
+> **Watch In Code companion:** https://www.youtube.com/watch?v=i3Dg3yAOHzk  
+> **Discord community:** https://discord.gg/3Qs2uejUf9
 
 Most modern AI models store their learned numbers using **floating point**: storing a number as a few significant digits plus where the decimal point goes. Tiny and huge numbers keep the same number of digits.
 

@@ -11,6 +11,7 @@ Every script in this folder runs on **Python 3 standard library only**: no PyTor
 - **Study Notes & Glossary:** [notes.md](notes.md)
 - **Printable PDF:** [looped-models.pdf](looped-models.pdf)
 - **Web Edition:** https://hackersintheloop.org/learn/topics/looped-models/
+- **Discord Community:** [Join Hackers in the Loop](https://discord.gg/3Qs2uejUf9)
 <!-- END-STUDY-LINKS -->
 
 ## Quickstart

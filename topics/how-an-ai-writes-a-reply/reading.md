@@ -6,7 +6,8 @@
 > **Runnable code & quickstart:** [README.md](README.md)  
 > **Printable PDF:** [how-an-ai-writes-a-reply.pdf](how-an-ai-writes-a-reply.pdf)  
 > **Watch full lesson:** https://www.youtube.com/watch?v=plLLBq09NQY  
-> **Watch In Code companion:** https://www.youtube.com/watch?v=X3k9aeX1J5Y
+> **Watch In Code companion:** https://www.youtube.com/watch?v=X3k9aeX1J5Y  
+> **Discord community:** https://discord.gg/3Qs2uejUf9
 
 You type a question into an AI chat, hit Enter, and a reply streams onto the screen. Ask the exact same question a second time, and the reply changes. What actually happens between hitting Enter and seeing those words, and why does the same AI give a different answer the second time?
 

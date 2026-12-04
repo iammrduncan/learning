@@ -11,6 +11,7 @@ Code for the **Inside an AI Model** topic (`T-inside-an-ai-model`), covering 3D 
 - **Web Edition:** https://hackersintheloop.org/learn/topics/inside-an-ai-model/
 - **Watch Full Lesson:** https://www.youtube.com/watch?v=fZnxfQnZ7Fg
 - **Watch In Code Companion:** https://www.youtube.com/watch?v=WSoI1D377yQ
+- **Discord Community:** [Join Hackers in the Loop](https://discord.gg/3Qs2uejUf9)
 <!-- END-STUDY-LINKS -->
 
 ## Track 1: Zero-Dependency Python 3 (`< 0.1 s` each)

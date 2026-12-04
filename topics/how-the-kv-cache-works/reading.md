@@ -6,7 +6,8 @@
 > **Runnable code & quickstart:** [README.md](README.md)  
 > **Printable PDF:** [how-the-kv-cache-works.pdf](how-the-kv-cache-works.pdf)  
 > **Watch full lesson:** https://www.youtube.com/watch?v=O4H1uAj3kAM  
-> **Watch In Code companion:** https://www.youtube.com/watch?v=EttVD2AXgPc
+> **Watch In Code companion:** https://www.youtube.com/watch?v=EttVD2AXgPc  
+> **Discord community:** https://discord.gg/3Qs2uejUf9
 
 We asked a real open AI model on a laptop, LiquidAI's LFM2.5-230M, to complete `The capital of Spain is`, and it answered `' Paris'` with a 95.22 percent probability. Nothing was wrong with its learned weights. When we sent the full Spain prompt cleanly, the exact same model answered `' Madrid'` at 93.66 percent.
 

@@ -6,7 +6,8 @@
 > **Runnable code & quickstart:** [README.md](README.md)  
 > **Printable PDF:** [how-ai-knows-what-words-mean.pdf](how-ai-knows-what-words-mean.pdf)  
 > **Watch full lesson:** https://www.youtube.com/watch?v=6vwvsVmgwtc  
-> **Watch In Code companion:** https://www.youtube.com/watch?v=3ss_6cK7FIo
+> **Watch In Code companion:** https://www.youtube.com/watch?v=3ss_6cK7FIo  
+> **Discord community:** https://discord.gg/3Qs2uejUf9
 
 An AI model never sees English letters. Every word enters as a whole number. So how does it know that `doctor` means `physician`, or that `Paris` goes with `France`?
 

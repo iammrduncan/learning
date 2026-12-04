@@ -8,6 +8,7 @@
 - **Runnable Code:** [README.md](README.md)
 - **Full Lesson Video:** https://www.youtube.com/watch?v=pC35mk8Wuqo
 - **In Code Video:** https://www.youtube.com/watch?v=lAnC7XlGjYE
+- **Discord Community:** https://discord.gg/3Qs2uejUf9
 
 ## Core Question
 

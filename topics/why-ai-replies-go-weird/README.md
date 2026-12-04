@@ -11,6 +11,7 @@ Code for the **Why AI Replies Go Weird** topic (`T-why-ai-replies-go-weird`), co
 - **Web Edition:** https://hackersintheloop.org/learn/topics/why-ai-replies-go-weird/
 - **Watch Full Lesson:** https://www.youtube.com/watch?v=bxzdxS4Gmgg
 - **Watch In Code Companion:** https://www.youtube.com/watch?v=DsHAr5fJFyE
+- **Discord Community:** [Join Hackers in the Loop](https://discord.gg/3Qs2uejUf9)
 <!-- END-STUDY-LINKS -->
 
 ## Track 1: Zero-Dependency Python 3 (`< 0.1 s` each)

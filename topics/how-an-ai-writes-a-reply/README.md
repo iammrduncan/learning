@@ -11,6 +11,7 @@ Code for the **How an AI Writes a Reply** topic (`T-how-an-ai-writes-a-reply`), 
 - **Web Edition:** https://hackersintheloop.org/learn/topics/how-an-ai-writes-a-reply/
 - **Watch Full Lesson:** https://www.youtube.com/watch?v=plLLBq09NQY
 - **Watch In Code Companion:** https://www.youtube.com/watch?v=X3k9aeX1J5Y
+- **Discord Community:** [Join Hackers in the Loop](https://discord.gg/3Qs2uejUf9)
 <!-- END-STUDY-LINKS -->
 
 ## Track 1: Zero-Dependency Python 3 (`< 0.1 s` each)

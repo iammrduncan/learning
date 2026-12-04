@@ -6,7 +6,8 @@
 > **Runnable code & quickstart:** [README.md](README.md)  
 > **Printable PDF:** [size-vs-accuracy.pdf](size-vs-accuracy.pdf)  
 > **Watch full lesson:** https://www.youtube.com/watch?v=pC35mk8Wuqo  
-> **Watch In Code companion:** https://www.youtube.com/watch?v=lAnC7XlGjYE
+> **Watch In Code companion:** https://www.youtube.com/watch?v=lAnC7XlGjYE  
+> **Discord community:** https://discord.gg/3Qs2uejUf9
 
 LiquidAI's LFM2.5-230M holds about 230 million learned numbers, called **parameters**: the model's learned numbers, also called weights. Training sets them. Running the model only reads them. Stored at two bytes each, those numbers fill about 459 megabytes (MB) on disk. Stored at four bytes each, the exact same numbers would take about 919 MB. At one byte each, they would take about 230 MB, a quarter of the four-byte size.
 

@@ -6,7 +6,8 @@
 > **Runnable code & quickstart:** [README.md](README.md)  
 > **Printable PDF:** [inside-an-ai-model.pdf](inside-an-ai-model.pdf)  
 > **Watch full lesson:** https://www.youtube.com/watch?v=fZnxfQnZ7Fg  
-> **Watch In Code companion:** https://www.youtube.com/watch?v=WSoI1D377yQ
+> **Watch In Code companion:** https://www.youtube.com/watch?v=WSoI1D377yQ  
+> **Discord community:** https://discord.gg/3Qs2uejUf9
 
 Open up a modern AI model and you find hundreds of millions of stored numbers. What is that machine actually made of, where do its 230 million numbers live, and does chatting with it change them?
 

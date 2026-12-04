@@ -11,6 +11,7 @@ Code for the **How the KV Cache Works** topic (`T-how-the-kv-cache-works`), cove
 - **Web Edition:** https://hackersintheloop.org/learn/topics/how-the-kv-cache-works/
 - **Watch Full Lesson:** https://www.youtube.com/watch?v=O4H1uAj3kAM
 - **Watch In Code Companion:** https://www.youtube.com/watch?v=EttVD2AXgPc
+- **Discord Community:** [Join Hackers in the Loop](https://discord.gg/3Qs2uejUf9)
 <!-- END-STUDY-LINKS -->
 
 ## Track 1: Zero-Dependency Python 3 (`< 0.1 s` each)
