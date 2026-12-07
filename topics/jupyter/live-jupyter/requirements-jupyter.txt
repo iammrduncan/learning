@@ -1,0 +1,20 @@
+# Dependencies for the hands-on JupyterLab notebooks (../notebooks/) and
+# Track 2 live Jupyter / marimo verification scripts (live-jupyter/).
+#
+# Track 1 scripts in the topic root (*.py) require Python 3.10+ standard library
+# only and need ZERO pip packages.
+#
+# Reference environment verified in topics/jupyter/research.md:
+# jupyterlab 4.6.7, ipykernel 7.4.0, nbformat 5.11.1, nbclient 0.11.0,
+# numpy 2.5.5, matplotlib 3.11.2, nbstripout 0.9.2, jupytext 1.19.7, marimo 0.26.1.
+
+jupyterlab>=4.0.0
+ipykernel>=6.29.0
+nbformat>=5.10.0
+nbclient>=0.10.0
+numpy>=2.0.0
+matplotlib>=3.9.0
+nbstripout>=0.8.0
+jupytext>=1.16.0
+nbdime>=4.0.0
+marimo>=0.10.0
